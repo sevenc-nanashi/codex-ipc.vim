@@ -1,0 +1,18 @@
+{
+  "fmt": {
+    "include": [
+      "README.md",
+      "deno.json",
+      "denops/"
+    ],
+    "indentWidth": 2,
+    "lineWidth": 100,
+    "semiColons": true,
+    "singleQuote": false
+  },
+  "tasks": {
+    "check": "deno check denops/codex_ipc/main.ts denops/codex_ipc/main_test.ts",
+    "test": "deno test --allow-read denops/codex_ipc/main_test.ts",
+    "fmt": "deno fmt"
+  }
+}
